@@ -1,0 +1,27 @@
+menu_item_id,item_name,category,unit_price,is_available
+101,Classic Margherita,Pizza,11.95,True
+102,Spicy Pepperoni,Pizza,13.5,True
+103,Copper Oven Special,Pizza,15.95,True
+104,Garden Vegetable,Pizza,12.95,True
+105,Four Cheese,Pizza,13.95,True
+106,BBQ Chicken,Pizza,14.5,True
+107,Prosciutto e Funghi,Pizza,14.95,True
+108,Diavola,Pizza,14.25,True
+201,Carbonara,Pasta,12.5,True
+202,Beef Bolognese,Pasta,12.95,True
+203,Pesto Linguine,Pasta,11.95,True
+204,Arrabbiata,Pasta,11.5,True
+301,Garlic Dough Balls,Sides,5.5,True
+302,Marinated Olives,Sides,4.25,True
+303,House Salad,Sides,4.95,True
+304,Skin-on Fries,Sides,4.5,True
+401,Tiramisu,Desserts,6.5,True
+402,Chocolate Brownie,Desserts,6.25,True
+403,Vanilla Gelato,Desserts,5.5,True
+501,Still Water,Drinks,2.95,True
+502,Sparkling Water,Drinks,2.95,True
+503,Cola,Drinks,3.5,True
+504,Lemonade,Drinks,3.5,True
+505,Espresso,Drinks,2.75,True
+506,House Red 175ml,Drinks,6.95,True
+507,House White 175ml,Drinks,6.95,True

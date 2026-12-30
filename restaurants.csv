@@ -1,0 +1,8 @@
+restaurant_id,restaurant_name,city,region,address_line,postcode,seating_capacity,opened_date
+1,Copper Oven London Soho,London,Greater London,18 Frith Street,W1D 4RQ,120,2016-04-12
+2,Copper Oven Manchester Northern Quarter,manchester,North West,42 Tib Street,M4 1SH,90,2018-09-03
+3,Copper Oven Birmingham Jewellery Quarter,Birmingham,West Midlands,7 Vyse Street,B18 6LT,80,2019-06-21
+4,Copper Oven Edinburgh Old Town,Edinburgh,Scotland,25 Cockburn Street,EH1 1BP,70,2020-02-14
+5,Copper Oven Bristol Harbourside,bristol,South West,3 Canon's Road,BS1 5UH,85,2021-11-08
+1,Copper Oven London Soho,London,Greater London,18 Frith Street,W1D 4RQ,120,2016-04-12
+2,Copper Oven Manchester Northern Quarter,manchester,North West,42 Tib Street,M4 1SH,90,2018-09-03
